@@ -83,7 +83,7 @@ Berikut beberapa proyek yang paling relevan dengan kemampuan dan fokus pengemban
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/InterSky-Codex/pengaduanapp">🏫 SuaraSiswa</a></h3>
+      <h3><a href="https://github.com/InterSky-Codex/SuaraSiswa">🏫 SuaraSiswa</a></h3>
       <p>
         Aplikasi pengaduan sekolah yang dibuat sebagai proyek kompetensi keahlian. Proyek ini berfokus pada alur penyampaian dan pengelolaan pengaduan dengan pemisahan hak akses pengguna.
       </p>
@@ -97,6 +97,16 @@ Berikut beberapa proyek yang paling relevan dengan kemampuan dan fokus pengemban
       <p>
         <a href="https://intersky-codex.github.io/My-Portfolio/">Live Website</a><br />
         <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>Bootstrap 5.3</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/InterSky-Codex/minishop-ecommerce">MiniShop</a></h3>
+      <p>
+        Platform e-commerce full-stack yang dibangun dengan Laravel 13, React, dan MySQL, mencakup fitur pengelolaan produk, keranjang belanja, proses pembayaran transaksi, serta dasbor admin.
+      </p>
+      <p>
+        <a href="https://intersky-codex.github.io/minishop-ecommerce/">Live Website</a><br />
+        <code>Rest-API</code> · <code>Laravel</code> · <code>MySQL</code> · <code>PHP</code> . <code>React</code> . <code>Vite</code> . <code>TailwindCSS</code>
       </p>
     </td>
   </tr>
