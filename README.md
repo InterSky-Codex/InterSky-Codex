@@ -99,6 +99,8 @@ Berikut beberapa proyek yang paling relevan dengan kemampuan dan fokus pengemban
         <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>Bootstrap 5.3</code>
       </p>
     </td>
+    </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/InterSky-Codex/minishop-ecommerce">MiniShop</a></h3>
       <p>
